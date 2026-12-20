@@ -1,61 +1,53 @@
 {
- "generated_at": "2026-12-19T22:00:13Z",
- "data_through": "2026-12-18",
+ "generated_at": "2026-12-20T12:30:12Z",
+ "data_through": "2026-12-19",
  "windows": {
   "7d": {
-   "start": "2026-12-12",
-   "end": "2026-12-18",
+   "start": "2026-12-13",
+   "end": "2026-12-19",
    "scotland": {
-    "mwh": 377219.9,
-    "gbp": -2352928
+    "mwh": 353547.6,
+    "gbp": -2552762
    },
    "zones": {
     "north_of_B4": {
-     "mwh": 359518.6,
-     "gbp": -2683418,
+     "mwh": 336508.2,
+     "gbp": -2964580,
      "units": 46,
-     "gbp_per_mwh": -7.46
+     "gbp_per_mwh": -8.81
     },
     "B4_to_B6": {
-     "mwh": 17701.3,
-     "gbp": 330490,
-     "units": 20,
-     "gbp_per_mwh": 18.67
+     "mwh": 17039.4,
+     "gbp": 411818,
+     "units": 18,
+     "gbp_per_mwh": 24.17
     }
    }
   },
   "30d": {
-   "start": "2026-11-19",
-   "end": "2026-12-18",
+   "start": "2026-11-20",
+   "end": "2026-12-19",
    "scotland": {
-    "mwh": 1154871.4,
-    "gbp": -13801972
+    "mwh": 1170444.7,
+    "gbp": -13524003
    },
    "zones": {
     "north_of_B4": {
-     "mwh": 1060809.1,
-     "gbp": -15012861,
+     "mwh": 1073530.5,
+     "gbp": -14947039,
      "units": 47,
-     "gbp_per_mwh": -14.15
+     "gbp_per_mwh": -13.92
     },
     "B4_to_B6": {
-     "mwh": 94062.3,
-     "gbp": 1210889,
-     "units": 33,
-     "gbp_per_mwh": 12.87
+     "mwh": 96914.2,
+     "gbp": 1423036,
+     "units": 34,
+     "gbp_per_mwh": 14.68
     }
    }
   }
  },
  "daily": [
-  {
-   "date": "2026-09-20",
-   "complete": true,
-   "north_of_B4_mwh": 86238.2,
-   "north_of_B4_gbp": 3830742,
-   "B4_to_B6_mwh": 16953.6,
-   "B4_to_B6_gbp": 1291781
-  },
   {
    "date": "2026-09-21",
    "complete": true,
@@ -767,36 +759,44 @@
    "north_of_B4_gbp": -481737,
    "B4_to_B6_mwh": 1070.8,
    "B4_to_B6_gbp": 46226
+  },
+  {
+   "date": "2026-12-19",
+   "complete": true,
+   "north_of_B4_mwh": 13991.2,
+   "north_of_B4_gbp": -4359,
+   "B4_to_B6_mwh": 2904.1,
+   "B4_to_B6_gbp": 211509
   }
  ],
  "top_sites_30d": [
   {
    "site": "Moray East",
    "zone": "north_of_B4",
-   "mwh": 312571.9,
-   "gbp": -19698109,
-   "gbp_per_mwh": -63.02
+   "mwh": 312162.6,
+   "gbp": -19644924,
+   "gbp_per_mwh": -62.93
   },
   {
    "site": "Seagreen",
    "zone": "north_of_B4",
-   "mwh": 255792.6,
-   "gbp": 3579825,
-   "gbp_per_mwh": 14.0
+   "mwh": 261749.3,
+   "gbp": 3651705,
+   "gbp_per_mwh": 13.95
   },
   {
    "site": "Moray West",
    "zone": "north_of_B4",
-   "mwh": 236337.7,
-   "gbp": -892944,
-   "gbp_per_mwh": -3.78
+   "mwh": 242876.0,
+   "gbp": -965615,
+   "gbp_per_mwh": -3.98
   },
   {
    "site": "Viking",
    "zone": "north_of_B4",
-   "mwh": 82940.0,
-   "gbp": 1571423,
-   "gbp_per_mwh": 18.95
+   "mwh": 83475.6,
+   "gbp": 1581405,
+   "gbp_per_mwh": 18.94
   },
   {
    "site": "Beatrice",
@@ -808,22 +808,22 @@
   {
    "site": "Neart na Gaoithe",
    "zone": "B4_to_B6",
-   "mwh": 29834.4,
-   "gbp": 49328,
-   "gbp_per_mwh": 1.65
+   "mwh": 31006.5,
+   "gbp": 153883,
+   "gbp_per_mwh": 4.96
   },
   {
    "site": "Dorenell",
    "zone": "north_of_B4",
-   "mwh": 28230.0,
-   "gbp": -1298211,
+   "mwh": 28217.1,
+   "gbp": -1297812,
    "gbp_per_mwh": -45.99
   },
   {
    "site": "Dorenell Two",
    "zone": "north_of_B4",
-   "mwh": 22366.9,
-   "gbp": -1031726,
+   "mwh": 22356.4,
+   "gbp": -1031398,
    "gbp_per_mwh": -46.13
   },
   {
@@ -850,30 +850,30 @@
   {
    "site": "Gordonbush Extension",
    "zone": "north_of_B4",
-   "mwh": 6337.2,
-   "gbp": 107904,
+   "mwh": 6387.1,
+   "gbp": 108741,
    "gbp_per_mwh": 17.03
   },
   {
    "site": "Halsary",
    "zone": "north_of_B4",
-   "mwh": 6177.3,
-   "gbp": 65421,
+   "mwh": 6238.8,
+   "gbp": 66066,
    "gbp_per_mwh": 10.59
   },
   {
    "site": "Kype Muir",
    "zone": "B4_to_B6",
-   "mwh": 5713.0,
-   "gbp": -103744,
-   "gbp_per_mwh": -18.16
+   "mwh": 5660.7,
+   "gbp": -103107,
+   "gbp_per_mwh": -18.21
   },
   {
    "site": "Benbrack",
    "zone": "B4_to_B6",
-   "mwh": 5463.7,
-   "gbp": -466427,
-   "gbp_per_mwh": -85.37
+   "mwh": 5473.6,
+   "gbp": -466519,
+   "gbp_per_mwh": -85.23
   }
  ],
  "checks": {
