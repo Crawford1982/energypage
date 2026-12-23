@@ -44,6 +44,21 @@
     $("hero-gbp").textContent = money(w7.scotland.gbp);
     $("m30-gwh").textContent = gwh(w30.scotland.mwh) + " GWh";
     $("m30-gbp").textContent = money(w30.scotland.gbp);
+    renderMorayNote(d);
+  }
+
+  // Say so when a negative 30-day total is down to the two Moray farms alone.
+  // Hidden unless both are in the data and everyone else, together, was paid.
+  function renderMorayNote(d) {
+    var note = $("moray-note");
+    var total = d.windows["30d"].scotland.gbp;
+    var moray = d.top_sites_30d.filter(function (s) { return s.site === "Moray East" || s.site === "Moray West"; });
+    var sum = moray.reduce(function (t, s) { return t + s.gbp; }, 0);
+    var others = total - sum;
+    note.hidden = !(moray.length === 2 && total < 0 && others > 0);
+    if (note.hidden) return;
+    note.textContent = "The 30-day total is below zero because of two offshore wind farms. Moray East and Moray West together paid the grid a net " +
+      money(-sum) + ", while all other Scottish wind farms together were paid a net " + money(others) + ".";
   }
 
   function renderZones(d) {
