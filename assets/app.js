@@ -89,7 +89,7 @@
         return;
       }
       var tip = shortDate(r.date) + ": " + mwhText(r.north_of_B4_mwh + r.B4_to_B6_mwh) + " (" +
-        "north of B4 " + mwhText(r.north_of_B4_mwh) + ", B4 to B6 " + mwhText(r.B4_to_B6_mwh) + "), paid " +
+        "north of B4 " + mwhText(r.north_of_B4_mwh) + ", B4 to B6 " + mwhText(r.B4_to_B6_mwh) + "), net paid " +
         money(r.north_of_B4_gbp + r.B4_to_B6_gbp);
       var g = el("g", {});
       g.appendChild(el("title", {}, tip));
