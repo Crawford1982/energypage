@@ -1,61 +1,53 @@
 {
- "generated_at": "2026-12-31T14:41:23Z",
- "data_through": "2026-12-30",
+ "generated_at": "2027-01-01T15:05:20Z",
+ "data_through": "2026-12-31",
  "windows": {
   "7d": {
-   "start": "2026-12-24",
-   "end": "2026-12-30",
+   "start": "2026-12-25",
+   "end": "2026-12-31",
    "scotland": {
-    "mwh": 470587.3,
-    "gbp": 12858679
+    "mwh": 405499.1,
+    "gbp": 10555340
    },
    "zones": {
     "north_of_B4": {
-     "mwh": 405108.5,
-     "gbp": 9878519,
-     "units": 60,
-     "gbp_per_mwh": 24.38
+     "mwh": 351150.8,
+     "gbp": 8108099,
+     "units": 57,
+     "gbp_per_mwh": 23.09
     },
     "B4_to_B6": {
-     "mwh": 65478.8,
-     "gbp": 2980160,
-     "units": 43,
-     "gbp_per_mwh": 45.51
+     "mwh": 54348.3,
+     "gbp": 2447241,
+     "units": 40,
+     "gbp_per_mwh": 45.03
     }
    }
   },
   "30d": {
-   "start": "2026-12-01",
-   "end": "2026-12-30",
+   "start": "2026-12-02",
+   "end": "2026-12-31",
    "scotland": {
-    "mwh": 1306115.7,
-    "gbp": 4841258
+    "mwh": 1259625.8,
+    "gbp": 4732746
    },
    "zones": {
     "north_of_B4": {
-     "mwh": 1170002.0,
-     "gbp": 114036,
+     "mwh": 1130566.0,
+     "gbp": 1848,
      "units": 61,
-     "gbp_per_mwh": 0.1
+     "gbp_per_mwh": 0.0
     },
     "B4_to_B6": {
-     "mwh": 136113.6,
-     "gbp": 4727223,
+     "mwh": 129059.8,
+     "gbp": 4730898,
      "units": 43,
-     "gbp_per_mwh": 34.73
+     "gbp_per_mwh": 36.66
     }
    }
   }
  },
  "daily": [
-  {
-   "date": "2026-10-02",
-   "complete": true,
-   "north_of_B4_mwh": 78799.8,
-   "north_of_B4_gbp": 610975,
-   "B4_to_B6_mwh": 13084.7,
-   "B4_to_B6_gbp": 486272
-  },
   {
    "date": "2026-10-03",
    "complete": true,
@@ -767,78 +759,79 @@
    "north_of_B4_gbp": 419410,
    "B4_to_B6_mwh": 3557.9,
    "B4_to_B6_gbp": 114512
+  },
+  {
+   "date": "2026-12-31",
+   "complete": true,
+   "north_of_B4_mwh": 11648.6,
+   "north_of_B4_gbp": -304983,
+   "B4_to_B6_mwh": 0.0,
+   "B4_to_B6_gbp": 0
   }
  ],
  "top_sites_30d": [
   {
    "site": "Seagreen",
    "zone": "north_of_B4",
-   "mwh": 313691.9,
-   "gbp": 4141610,
-   "gbp_per_mwh": 13.2
+   "mwh": 297846.8,
+   "gbp": 3916585,
+   "gbp_per_mwh": 13.15
   },
   {
    "site": "Moray East",
    "zone": "north_of_B4",
-   "mwh": 301467.8,
-   "gbp": -8343241,
-   "gbp_per_mwh": -27.68
+   "mwh": 294193.6,
+   "gbp": -7807452,
+   "gbp_per_mwh": -26.54
   },
   {
    "site": "Moray West",
    "zone": "north_of_B4",
-   "mwh": 287928.1,
-   "gbp": -2888145,
-   "gbp_per_mwh": -10.03
+   "mwh": 282716.2,
+   "gbp": -3169128,
+   "gbp_per_mwh": -11.21
   },
   {
    "site": "Viking",
    "zone": "north_of_B4",
-   "mwh": 79421.0,
-   "gbp": 1479830,
+   "mwh": 75126.2,
+   "gbp": 1399866,
    "gbp_per_mwh": 18.63
   },
   {
    "site": "Neart na Gaoithe",
    "zone": "B4_to_B6",
-   "mwh": 28021.9,
-   "gbp": 813448,
-   "gbp_per_mwh": 29.03
+   "mwh": 24992.5,
+   "gbp": 838625,
+   "gbp_per_mwh": 33.56
   },
   {
    "site": "Beatrice",
    "zone": "north_of_B4",
-   "mwh": 25274.8,
-   "gbp": 348314,
-   "gbp_per_mwh": 13.78
+   "mwh": 24217.6,
+   "gbp": 284887,
+   "gbp_per_mwh": 11.76
   },
   {
    "site": "Dorenell",
    "zone": "north_of_B4",
-   "mwh": 22196.5,
-   "gbp": -471092,
-   "gbp_per_mwh": -21.22
-  },
-  {
-   "site": "Dorenell Two",
-   "zone": "north_of_B4",
-   "mwh": 18774.2,
-   "gbp": -328264,
-   "gbp_per_mwh": -17.48
+   "mwh": 20761.0,
+   "gbp": -424595,
+   "gbp_per_mwh": -20.45
   },
   {
    "site": "Limekiln",
    "zone": "north_of_B4",
-   "mwh": 18746.4,
-   "gbp": 524861,
+   "mwh": 17822.0,
+   "gbp": 498981,
    "gbp_per_mwh": 28.0
   },
   {
-   "site": "North Kyle",
-   "zone": "B4_to_B6",
-   "mwh": 17953.0,
-   "gbp": 380703,
-   "gbp_per_mwh": 21.21
+   "site": "Dorenell Two",
+   "zone": "north_of_B4",
+   "mwh": 17561.9,
+   "gbp": -288827,
+   "gbp_per_mwh": -16.45
   },
   {
    "site": "Stronelairg",
@@ -846,6 +839,13 @@
    "mwh": 15856.6,
    "gbp": 1277244,
    "gbp_per_mwh": 80.55
+  },
+  {
+   "site": "North Kyle",
+   "zone": "B4_to_B6",
+   "mwh": 15623.5,
+   "gbp": 332218,
+   "gbp_per_mwh": 21.26
   },
   {
    "site": "South Kyle",
@@ -857,23 +857,23 @@
   {
    "site": "Statkraft 011 (unnamed site)",
    "zone": "north_of_B4",
-   "mwh": 7447.3,
-   "gbp": 181151,
+   "mwh": 7065.7,
+   "gbp": 171868,
    "gbp_per_mwh": 24.32
   },
   {
    "site": "Beinn an Tuirc III",
    "zone": "north_of_B4",
-   "mwh": 7035.7,
-   "gbp": 72031,
+   "mwh": 6987.5,
+   "gbp": 71538,
    "gbp_per_mwh": 10.24
   },
   {
-   "site": "Halsary",
-   "zone": "north_of_B4",
-   "mwh": 6853.3,
-   "gbp": 71827,
-   "gbp_per_mwh": 10.48
+   "site": "Hagshaw Hill Repower",
+   "zone": "B4_to_B6",
+   "mwh": 6747.5,
+   "gbp": 79023,
+   "gbp_per_mwh": 11.71
   }
  ],
  "checks": {
