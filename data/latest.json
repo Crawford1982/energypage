@@ -1,42 +1,42 @@
 {
- "generated_at": "2027-01-01T15:05:20Z",
- "data_through": "2026-12-31",
+ "generated_at": "2027-01-02T13:52:11Z",
+ "data_through": "2027-01-01",
  "windows": {
   "7d": {
-   "start": "2026-12-25",
-   "end": "2026-12-31",
+   "start": "2026-12-26",
+   "end": "2027-01-01",
    "scotland": {
-    "mwh": 405499.1,
-    "gbp": 10555340
+    "mwh": 395446.1,
+    "gbp": 10411046
    },
    "zones": {
     "north_of_B4": {
-     "mwh": 351150.8,
-     "gbp": 8108099,
+     "mwh": 341182.1,
+     "gbp": 7968220,
      "units": 57,
-     "gbp_per_mwh": 23.09
+     "gbp_per_mwh": 23.35
     },
     "B4_to_B6": {
-     "mwh": 54348.3,
-     "gbp": 2447241,
-     "units": 40,
-     "gbp_per_mwh": 45.03
+     "mwh": 54264.1,
+     "gbp": 2442827,
+     "units": 38,
+     "gbp_per_mwh": 45.02
     }
    }
   },
   "30d": {
-   "start": "2026-12-02",
-   "end": "2026-12-31",
+   "start": "2026-12-03",
+   "end": "2027-01-01",
    "scotland": {
-    "mwh": 1259625.8,
-    "gbp": 4732746
+    "mwh": 1248936.3,
+    "gbp": 5699463
    },
    "zones": {
     "north_of_B4": {
-     "mwh": 1130566.0,
-     "gbp": 1848,
+     "mwh": 1119876.5,
+     "gbp": 968565,
      "units": 61,
-     "gbp_per_mwh": 0.0
+     "gbp_per_mwh": 0.86
     },
     "B4_to_B6": {
      "mwh": 129059.8,
@@ -48,14 +48,6 @@
   }
  },
  "daily": [
-  {
-   "date": "2026-10-03",
-   "complete": true,
-   "north_of_B4_mwh": 38170.8,
-   "north_of_B4_gbp": 52566,
-   "B4_to_B6_mwh": 2453.9,
-   "B4_to_B6_gbp": 81759
-  },
   {
    "date": "2026-10-04",
    "complete": true,
@@ -767,6 +759,14 @@
    "north_of_B4_gbp": -304983,
    "B4_to_B6_mwh": 0.0,
    "B4_to_B6_gbp": 0
+  },
+  {
+   "date": "2027-01-01",
+   "complete": true,
+   "north_of_B4_mwh": 2779.3,
+   "north_of_B4_gbp": -86340,
+   "B4_to_B6_mwh": 0.0,
+   "B4_to_B6_gbp": 0
   }
  ],
  "top_sites_30d": [
@@ -780,16 +780,16 @@
   {
    "site": "Moray East",
    "zone": "north_of_B4",
-   "mwh": 294193.6,
-   "gbp": -7807452,
-   "gbp_per_mwh": -26.54
+   "mwh": 284660.0,
+   "gbp": -6903133,
+   "gbp_per_mwh": -24.25
   },
   {
    "site": "Moray West",
    "zone": "north_of_B4",
-   "mwh": 282716.2,
-   "gbp": -3169128,
-   "gbp_per_mwh": -11.21
+   "mwh": 283194.7,
+   "gbp": -3215210,
+   "gbp_per_mwh": -11.35
   },
   {
    "site": "Viking",
@@ -808,16 +808,16 @@
   {
    "site": "Beatrice",
    "zone": "north_of_B4",
-   "mwh": 24217.6,
-   "gbp": 284887,
-   "gbp_per_mwh": 11.76
+   "mwh": 23667.7,
+   "gbp": 302208,
+   "gbp_per_mwh": 12.77
   },
   {
    "site": "Dorenell",
    "zone": "north_of_B4",
-   "mwh": 20761.0,
-   "gbp": -424595,
-   "gbp_per_mwh": -20.45
+   "mwh": 20086.1,
+   "gbp": -368134,
+   "gbp_per_mwh": -18.33
   },
   {
    "site": "Limekiln",
@@ -829,9 +829,9 @@
   {
    "site": "Dorenell Two",
    "zone": "north_of_B4",
-   "mwh": 17561.9,
-   "gbp": -288827,
-   "gbp_per_mwh": -16.45
+   "mwh": 17152.4,
+   "gbp": -254128,
+   "gbp_per_mwh": -14.82
   },
   {
    "site": "Stronelairg",
@@ -924,16 +924,14 @@
     "source_url": "https://www.energyvoice.com/renewables-energy-transition/wind/uk-wind/590566/scottish-wind-curtailment-costs-hit-343m-in-2025-as-grid-constraints-worsened-report-finds/"
    }
   ],
-  "source_gaps": [
-   "2025-10-14"
-  ],
+  "source_gaps": [],
   "mapping": {
    "scottish_units": 135,
    "verified": 96
   }
  },
  "attribution": [
-  "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2026",
+  "Contains BMRS data \u00a9 Elexon Limited copyright and database right 2027",
   "Supported by National Energy SO Open Data"
  ],
  "licences": {
